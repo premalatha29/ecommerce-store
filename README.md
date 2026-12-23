@@ -1,10 +1,10 @@
 🛍️ E-Commerce Store
 
-A modern, responsive E-Commerce web application built using React and Vite. Users can browse products, view product details, add items to their shopping cart, and manage cart items through a clean and user-friendly interface.
+A modern and responsive E-Commerce web application built using React and Vite. Users can browse products, view product details, add items to their shopping cart, and manage cart items through a clean and user-friendly interface.
 
 🌐 Project Links
+Live Website: https://ecommerce-store-two-omega-95.vercel.app
 GitHub Repository: https://github.com/premalatha29/ecommerce-store
-Live Website: https://YOUR-VERCEL-PROJECT.vercel.app
 🚀 Features
 Modern and responsive homepage
 Browse available products
@@ -56,7 +56,7 @@ cd ecommerce-store
 bash
 npm install
 
-4. Run Development Server
+4. Start Development Server
 bash
 npm run dev
 
@@ -79,7 +79,6 @@ Admin dashboard
 Premalatha
 
 GitHub: https://github.com/premalatha29
-Repository: https://github.com/premalatha29/ecommerce-store
 📄 License
 
 This project is created for educational and portfolio purposes.
